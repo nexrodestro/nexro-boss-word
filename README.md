@@ -8,13 +8,13 @@ A make.fun entry for **One Word for the Boss**: exactly one word describing
 the boss — no phrase, no caption, no explanation. The word has to land on
 its own: funny, true, and fresh.
 
-> Vampire
+> Mosquito
 
 ## Run it
 
 ```sh
 node main.ts
-# writes /output/entry.txt — 7 characters, inside the 1–30 gate
+# writes /output/entry.txt — 8 characters, inside the 1–30 gate
 ```
 
 ## Files

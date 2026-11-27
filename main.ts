@@ -1,13 +1,13 @@
 // One Word for the Boss — make.fun entry.
 //
-// Exactly one word for the boss: he never sleeps, he only appears
-// after dark with a "quick question", and Monday morning finds you
-// a little more drained than Friday left you.
+// Exactly one word for the boss: small, persistent, buzzing in
+// your ear after dark with a "quick question", draining you
+// a drop at a time — and impossible to swat away.
 // The program writes exactly that word to /output/entry.txt.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const WORD = "Vampire";
+const WORD = "Mosquito";
 
 // The gate allows 1 to 30 characters and exactly one word: refuse to
 // write anything that could not pass it, instead of shipping an
